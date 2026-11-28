@@ -21,31 +21,31 @@ A desktop financial reconciliation, petty cash tracking, and fleet maintenance m
 
 ### 1. Secure Login Screen
 
-![Login Screen](screenshots/01_login_2.png)
+![Login Screen](screenshots/01_login.png)
 
 ### 2. Main Dashboard & Invoices Ledger
 
-![Main Dashboard](screenshots/02_dashboard_2.png)
+![Main Dashboard](screenshots/02_dashboard.png)
 
 ### 3. Fleet & Vehicle Maintenance Tracking
 
-![Fleet Management](screenshots/03_fleet_2.png)
+![Fleet Management](screenshots/03_fleet.png)
 
 ### 4. Pending Advances & Settlements
 
-![Pending & Payables](screenshots/04_pending_2.png)
+![Pending & Payables](screenshots/04_pending.png)
 
 ### 5. Financial Reconciliation & Wallet Control
 
-![Reconciliation](screenshots/05_reconciliation_2.png)
+![Reconciliation](screenshots/05_reconciliation.png)
 
 ### 6. Global Search & Material Tracking
 
-![Search Records](screenshots/06_search_page_2.png)
+![Search Records](screenshots/06_search_page.png)
 
 ### 7. Live Spending Analytics & Charts
 
-![Analytics](screenshots/07_analytics_2.png)
+![Analytics](screenshots/07_analytics.png)
 
 ---
 
