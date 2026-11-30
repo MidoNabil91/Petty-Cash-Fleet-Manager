@@ -43,6 +43,12 @@ View spending by vehicle and expense category.
 
 Python, CustomTkinter, Tkinter, openpyxl, JSON, and Matplotlib.
 
+## Demo
+
+This repository contains screenshots and documentation. The source code and Windows executable are kept private.
+
+If you'd like a short walkthrough of the app, [message me on LinkedIn](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5/).
+
 ## About Me
 
 **Mohamed Nabel** · Procurement Administrator
