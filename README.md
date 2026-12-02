@@ -77,6 +77,8 @@ The demonstrated reconciliation difference is **0.000 KWD**.
 | --- | --- |
 | [Login](screenshots/01_login.png) | Application authentication. |
 | [Search & Track](screenshots/06_search_page.png) | Historical records and material tracking. |
+| [Backup & Restore](screenshots/08_backup_restore.png) | Local database backup and recovery. |
+| [About](screenshots/09_about.png) | Application overview and version information. |
 
 The application also includes account management, audit logging, and database backup and restore controls.
 
