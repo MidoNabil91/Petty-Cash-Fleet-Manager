@@ -1,6 +1,6 @@
 # Integrated Operations Workspace – Desktop Edition
 
-**Petty Cash & Fleet Management System | V4.0.0**
+## Petty Cash & Fleet Management System | V4.0.0
 
 I developed this Python desktop application around the day-to-day procurement and petty cash workflows I handle as a Procurement Administrator.
 
@@ -100,7 +100,7 @@ The transition to SQLite in V4.0.0 represents the next stage of its development.
 
 ## Related Project
 
-[Integrated Operations Workspace – Web Edition](https://github.com/MidoNabil91/operations-financial-erp-showcase)
+[Integrated Operations Workspace – Web Edition](https://github.com/mohamednabel91/operations-financial-erp-showcase)
 
 The Web Edition is a separate project focused on broader procurement, financial, and operational workflows through a web-based interface.
 
@@ -118,4 +118,4 @@ For a walkthrough or further information, feel free to contact me on LinkedIn.
 
 My work focuses on procurement, operational coordination, financial tracking, and using Python to improve day-to-day business workflows.
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5/) · [GitHub](https://github.com/MidoNabil91)
+[LinkedIn](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5/) · [GitHub](https://github.com/mohamednabel91)
