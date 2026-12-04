@@ -112,10 +112,13 @@ The source code, executable files, and operational databases are kept private.
 
 For a walkthrough or further information, feel free to contact me on LinkedIn.
 
-## About Me
+## Contact
 
-**Mohamed Nabel** · Procurement Administrator
+For a demo, custom workflow automation or commercial inquiries:
 
-My work focuses on procurement, operational coordination, financial tracking, and using Python to improve day-to-day business workflows.
+- **Author:** Mohamed Nabel - Procurement, Operations & Python Application Development
+- **LinkedIn:** [Mohamed Abdeldayem](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
+- **GitHub:** [mohamednabel91](https://github.com/mohamednabel91)
+- **Location:** Kuwait (GCC & remote inquiries welcome)
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5/) · [GitHub](https://github.com/mohamednabel91)
+© 2026 Mohamed Nabel. All rights reserved.
